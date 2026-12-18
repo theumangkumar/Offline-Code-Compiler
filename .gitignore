@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json~
+
+# Local Runtime Database, Encryption Key, Backups & Screenshots
+# (Auto-generated at runtime by server/database/init.js and main.js)
+database/
+*.db
+*.sqlite
+*.sqlite3
+.encryption.key
+
+# Exported Reports (CSV)
+exports/
+
+# Build & Dist Artifacts
+dist/
+build/
+out/
+release/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs & Temp
+*.log
+logs/
+tmp/
+temp/

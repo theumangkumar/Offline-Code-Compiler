@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exam Login — ExamPro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="login-body">
+  <div class="login-container">
+    <div class="login-card">
+      <div class="login-header">
+        <h1>ExamPro</h1>
+        <p class="version-text">Secure Coding Examination System</p>
+      </div>
+
+      <div class="login-tabs">
+        <button class="tab-btn active" onclick="switchTab('student')">Student</button>
+        <button class="tab-btn" onclick="switchTab('admin')">Admin</button>
+      </div>
+
+      <!-- Student Login -->
+      <div id="student-form" class="login-form active">
+        <div class="form-group">
+          <label for="roll-number">Roll Number</label>
+          <input type="text" id="roll-number" placeholder="Enter your roll number" autocomplete="off">
+        </div>
+        <button class="btn btn-primary btn-full" onclick="studentLogin()">Start Exam</button>
+        <div id="student-error" class="error-msg hidden"></div>
+      </div>
+
+      <!-- Admin Login -->
+      <div id="admin-form" class="login-form">
+        <div class="form-group">
+          <label for="admin-username">Username</label>
+          <input type="text" id="admin-username" placeholder="Admin username" autocomplete="off">
+        </div>
+        <div class="form-group">
+          <label for="admin-password">Password</label>
+          <input type="password" id="admin-password" placeholder="Password" autocomplete="off">
+        </div>
+        <button class="btn btn-primary btn-full" onclick="adminLogin()">Login</button>
+        <div id="admin-error" class="error-msg hidden"></div>
+      </div>
+    </div>
+
+    <div class="login-footer">
+      <p>All activities are monitored and logged</p>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="js/login.js"></script>
+</body>
+
+</html>
